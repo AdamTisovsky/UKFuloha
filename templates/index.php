@@ -1,4 +1,9 @@
-<?php require '../includes/header.php'; ?>
+<?php 
+$pageTitle = "Home";
+require '../includes/header.php';
+?>
+
+
 
   <div class="main-banner change-name">
       <div class="container">

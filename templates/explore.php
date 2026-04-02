@@ -1,4 +1,6 @@
-<?php require '../includes/header.php'; ?>
+<?php 
+$pageTitle = "Explore";
+require '../includes/header.php'; ?>
 
     <div class="page-banner change-name">
         <div class="container">
