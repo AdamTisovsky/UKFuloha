@@ -20,4 +20,20 @@ function redirect($url, $permanent = false) {
         exit();
     }
 }
+
+function saveFormData($data, $file = '../data/messages.txt') {
+
+    $safeData = [];
+    foreach ($data as $key => $value) {
+        $safeData[$key] = htmlspecialchars($value);
+    }
+
+    $content = "";
+    foreach ($safeData as $key => $value) {
+        $content .= ucfirst($key) . ": $value\n";
+    }
+    $content .= "---\n";
+
+    file_put_contents($file, $content, FILE_APPEND | LOCK_EX);
+}
 ?>

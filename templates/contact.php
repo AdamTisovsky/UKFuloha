@@ -1,8 +1,4 @@
 <?php
-require '../functions/function.php';
-
-redirect('index.php');
-
 $pageTitle = "Kontakt";
 require '../includes/header.php';
 ?>

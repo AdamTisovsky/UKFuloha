@@ -1,6 +1,17 @@
 <?php 
+require '../functions/function.php';
+
+redirect('index.php');
+
+if (isset($_POST['form-submit'])) {
+    saveFormData($_POST);
+    redirect('contact.php');
+}
+
 $pageTitle = "Trending";
-require '../includes/header.php'; ?>
+require '../includes/header.php'; 
+
+?>
 
     <div class="page-banner change-name">
         <div class="container">
