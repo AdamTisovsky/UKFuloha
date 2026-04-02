@@ -1,8 +1,11 @@
-<?php 
+<?php
+require '../functions/function.php';
+
+redirect('index.php');
+
 $pageTitle = "Kontakt";
-require '../includes/header.php'; ?>
-
-
+require '../includes/header.php';
+?>
 
     <div class="page-banner change-name">
         <div class="container">
